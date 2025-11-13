@@ -1,0 +1,15 @@
+#
+# Environment file template for AI Analyst ERP
+# Copy this to `.env` and update the values as needed.
+#
+
+# OpenAI configuration
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Database configuration
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=erp_test
+DB_USER=postgres
+DB_PASSWORD=postgres123
+
